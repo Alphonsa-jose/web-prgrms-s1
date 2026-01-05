@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Functions Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="box">
+    <h1>String and Math Functions</h1>
+    <input type="text" id="inputBox" placeholder="Enter text or number...">
+    <p id="result"></p>
+
+    <h2>String Functions</h2>
+    <div class="btn-group">
+      <button onclick="getLength()">Length</button>
+      <button onclick="toUpper()">Upper Case</button>
+      <button onclick="toLower()">Lower Case</button>
+      <button onclick="charAt2()">Char at Index 2</button>
+      <button onclick="sliceText()">Slice (0–4)</button>
+      <button onclick="replaceHello()">Replace 'hello' → 'hi'</button>
+    </div>
+
+    <h2>Math Functions</h2>
+    <div class="btn-group">
+      <button onclick="squareRoot()">√</button>
+      <button onclick="roundNum()">Round</button>
+      <button onclick="ceilNum()">Ceil</button>
+      <button onclick="floorNum()">Floor</button>
+      <button onclick="absNum()">Absolute</button>
+      <button onclick="randomNum()">Random</button>
+    </div>
+  </div>
+
+  <script>
+    function getLength() {
+      let input = document.getElementById("inputBox").value;
+      document.getElementById("result").innerText = "Length: " + input.length;
+    }
+
+    function toUpper() {
+      let input = document.getElementById("inputBox").value;
+      document.getElementById("result").innerText = input.toUpperCase();
+    }
+
+    function toLower() {
+      let input = document.getElementById("inputBox").value;
+      document.getElementById("result").innerText = input.toLowerCase();
+    }
+
+    function charAt2() {
+      let input = document.getElementById("inputBox").value;
+      if (input.length > 2)
+        document.getElementById("result").innerText = "Character at index 2: " + input.charAt(2);
+      else
+        document.getElementById("result").innerText = "Input too short.";
+    }
+
+    function sliceText() {
+      let input = document.getElementById("inputBox").value;
+      document.getElementById("result").innerText = "Slice (0–4): " + input.slice(0, 4);
+    }
+
+    function replaceHello() {
+      let input = document.getElementById("inputBox").value;
+      document.getElementById("result").innerText = input.replace("hello", "hi");
+    }
+
+    function squareRoot() {
+      let num = parseFloat(document.getElementById("inputBox").value);
+      if (isNaN(num))
+        document.getElementById("result").innerText = "Enter a number!";
+      else
+        document.getElementById("result").innerText = "√ = " + Math.sqrt(num);
+    }
+
+    function roundNum() {
+      let num = parseFloat(document.getElementById("inputBox").value);
+      if (isNaN(num))
+        document.getElementById("result").innerText = "Enter a number!";
+      else
+        document.getElementById("result").innerText = "Rounded: " + Math.round(num);
+    }
+
+    function ceilNum() {
+      let num = parseFloat(document.getElementById("inputBox").value);
+      if (isNaN(num))
+        document.getElementById("result").innerText = "Enter a number!";
+      else
+        document.getElementById("result").innerText = "Ceiling: " + Math.ceil(num);
+    }
+
+    function floorNum() {
+      let num = parseFloat(document.getElementById("inputBox").value);
+      if (isNaN(num))
+        document.getElementById("result").innerText = "Enter a number!";
+      else
+        document.getElementById("result").innerText = "Floor: " + Math.floor(num);
+    }
+
+    function absNum() {
+      let num = parseFloat(document.getElementById("inputBox").value);
+      if (isNaN(num))
+        document.getElementById("result").innerText = "Enter a number!";
+      else
+        document.getElementById("result").innerText = "Absolute: " + Math.abs(num);
+    }
+
+    function randomNum() {
+      document.getElementById("result").innerText = "Random (0–1): " + Math.random();
+    }
+  </script>
+
+</body>
+</html>

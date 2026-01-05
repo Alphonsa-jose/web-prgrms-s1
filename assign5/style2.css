@@ -1,0 +1,6 @@
+.absolute-box {
+    position: absolute;
+    top: 80px;
+    left: 100px;
+    background-color: blue;
+border: 2px dashed red;}

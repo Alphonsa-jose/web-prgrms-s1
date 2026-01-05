@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mouseover Event Example</title>
+</head>
+<body>
+
+<h2>JavaScript Event Handling</h2>
+
+<p>This program displays a new image and text when the mouse comes over the existing image.</p>
+
+<!-- Original image -->
+<img id="myImage" src="img1.webp" 
+     onmouseover="changeContent()" 
+     onmouseout="resetContent()">
+
+<p id="demo">Hover over the image to see the change.</p>
+
+<script>
+  function changeContent() {
+    document.getElementById("myImage").src = "img2.jpg";
+    document.getElementById("demo").innerHTML = "You are hovering over the image!";
+  }
+
+  function resetContent() {
+    document.getElementById("myImage").src = "img3.jpg";
+    document.getElementById("demo").innerHTML = "Hover over the image to see the change.";
+  }
+</script>
+
+</body>
+</html>
